@@ -1,0 +1,9 @@
+
+{
+  "name": "FloraGuard AI - Smart Farming System",
+  "description": "An advanced AI-driven platform for real-time plant disease detection, environmental risk assessment, and regenerative treatment roadmaps.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
