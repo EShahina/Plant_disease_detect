@@ -20,8 +20,4 @@ An AI-powered web application that helps farmers and gardeners identify plant di
 - **AI**: Vercel AI SDK for disease recommendations
 - **Deployment**: Vercel
 
-
-
-
-
-https://v0.app/chat/plant-disease-detection-RJC9oXpzGex
+https://vm-7gyvvl6th8zwlfcpfovmdwa3.vusercontent.net/
