@@ -1,20 +1,27 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Plant Disease Detection App
 
-# Run and deploy your AI Studio app
+An AI-powered web application that helps farmers and gardeners identify plant diseases through image analysis. Simply upload or capture a photo of an affected plant leaf to get instant disease diagnosis, treatment recommendations, and prevention tips.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/temp/2
+- **AI Disease Detection** - Upload plant images for instant disease identification using machine learning
+- **Multilingual Support** - Available in English, Hindi, and Telugu
+- **Voice Assistance** - Text-to-speech for treatment recommendations
+- **Disease History** - Track your previous scans and results
+- **Treatment Guide** - Detailed treatment steps and prevention tips for common plant diseases
+- **Admin Dashboard** - Manage users and view analytics (admin only)
+- **Responsive Design** - Works on desktop and mobile devices
 
-## Run Locally
 
-**Prerequisites:**  Node.js
+## Tech Stack
+
+- **Frontend**: Next.js 15, React, Tailwind CSS, shadcn/ui
+- **Backend**: Supabase (Authentication & Database)
+- **AI**: Vercel AI SDK for disease recommendations
+- **Deployment**: Vercel
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+
+
+https://v0.app/chat/plant-disease-detection-RJC9oXpzGex
