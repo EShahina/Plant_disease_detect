@@ -98,6 +98,7 @@ The app will be available at `http://localhost:5173`.
 
 This project is licensed under the MIT License.
 
+https://v0-plant-disease-detection-git-main-23091a05k1-9254s-projects.vercel.app/
 ---
 
 <div align="center">
